@@ -13,7 +13,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private Transform sensorGround;
     [SerializeField] private Vector3 sensorSize;
     [SerializeField] private LayerMask layerGround;
-
+    
     private float currentJumpTime;
     private float movement;
 
@@ -42,6 +42,7 @@ public class PlayerController : MonoBehaviour
         OnJump();
         OnGround();
         OnMove();
+        Attack();
     }
 
     // -- MOVEMENT
@@ -110,4 +111,20 @@ public class PlayerController : MonoBehaviour
         Gizmos.DrawCube(sensorGround.position, sensorSize);
     }
 
+    // -- ENCAPSULAMENTOS
+
+    public int Movement()
+    {
+        return (int)movement;
+    }
+
+    public bool Grounded()
+    {
+        return OnGround();
+    }
+        
+    public bool Attack()
+    {
+        return Input.GetButtonDown("Fire1");
+    }
 }

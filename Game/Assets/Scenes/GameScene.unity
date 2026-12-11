@@ -137,11 +137,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 121226554343053877, guid: 9643041887896a34b89b2a9aba51a9ae, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.17
+      value: -0.16
       objectReference: {fileID: 0}
     - target: {fileID: 121226554343053877, guid: 9643041887896a34b89b2a9aba51a9ae, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.9
+      value: -2.73
       objectReference: {fileID: 0}
     - target: {fileID: 121226554343053877, guid: 9643041887896a34b89b2a9aba51a9ae, type: 3}
       propertyPath: m_LocalPosition.z
@@ -752,7 +752,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4032590085723052162, guid: 947a97bd6e97df546ac799f2180aa3c9, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.6226415, g: 0.6226415, b: 0.6226415, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
